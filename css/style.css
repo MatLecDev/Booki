@@ -1,0 +1,527 @@
+/****** General ***********/
+* {
+    font-family: 'Raleway', sans-serif;
+}
+
+:root {
+    --main-color: #0065FC;
+    --main-bg-color: #F2F2F2;
+    --filter-bg-color: #DEEBFF;
+}
+
+.fa-solid {
+    color: var(--main-color);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 50px;
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.section-title {
+    margin: 0;
+    font-size: 22px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+    filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+}
+
+.card img {
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 16px;
+}
+
+.euro {
+    font-weight: 700;
+}
+
+.neutral-star {
+    color: var(--main-bg-color)
+}
+
+/****** Header ***********/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 0 30px 0;
+    height: 70px;
+}
+
+header img {
+    width: 100px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    height: 100%;
+}
+
+nav a{
+    height: 100%;
+    border: 2px solid transparent;
+}
+
+nav a:hover{
+    color: var(--main-color);
+    border-top: 2px solid var(--main-color)
+}
+
+/****** Rechercher ***********/
+.rechercher form{
+    display: flex;
+    width: 400px;
+    max-width: 100%;
+    margin: 30px 0;
+}
+
+.icon{
+    padding: 10px;
+    background-color: var(--main-bg-color);
+    border-radius: 10px 0 0 10px;
+    width: 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.rechercher form input{
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top: 2px solid var(--main-bg-color);
+    border-bottom: 2px solid var(--main-bg-color);
+    width: 52%;
+    font-weight: bold;
+    text-align: center;
+}
+
+.rechercher form input:focus{
+    outline: none;
+}
+
+.rechercher form button{
+    border-radius: 0 10px 10px 0;
+    background-color: var(--main-color);
+    color: white;
+    border-width: 0;
+    width: 40%;
+    font-weight: bold;
+}
+
+.button-icon{
+    display: none;
+}
+
+.filtres-container {
+    display: flex;
+    gap: 30px;
+}
+
+.filtres{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filtre{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    border: 2px solid var(--main-bg-color);
+    border-radius: 40px;
+    padding: 0 15px;
+    font-weight: bold;
+    height: 40px;
+}
+
+.filtre:hover{
+    background-color: var(--filter-bg-color);
+}
+
+.info-text{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.info-text .fa-solid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--main-bg-color);
+    border-radius: 50%;
+    padding: 3px;
+    width: 20px;
+    height: 20px;
+}
+
+/****** Hebergements And Populaires ***********/
+.hebergements-and-populaires {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hebergements-and-populaires section {
+    background-color: var(--main-bg-color);
+    border-radius: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/****** Hebergements ***********/
+.hebergements {
+    width: 65%;
+}
+
+.hebergements-cards p, h3{
+    margin: 7px 0;
+}
+
+.hebergements h2{
+    padding-bottom: 30px;
+}
+
+.hebergements-cards{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.hebergements-cards a{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 31%;
+    min-width: 150px;
+    margin-bottom: 30px;
+}
+
+.hebergements-cards img{
+    width: 100%;
+    height: 110px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-bottom: 7px;
+}
+
+.afficher-plus{
+    font-weight: bold;
+    padding: 20px 0 0 0;
+    border: none;
+    font-size: 18px;
+}
+
+/****** Populaires ***********/
+.populaires {
+    width: 32%;
+}
+
+.populaires-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.populaires-cards .card {
+    display: flex;
+    margin-top: 33px;
+}
+
+.populaires-cards img {
+    width: 33%;
+    height: 136px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.populaires-cards .card-content {
+    width: 67%;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.populaires-cards .card-title {
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.populaires-cards .card-subtitle {
+    margin: 0;
+}
+
+.populaires-cards .card-rating {
+    margin-bottom: 5px;
+}
+
+
+/****** Activités ***********/
+.activites{
+    padding: 30px 50px;
+}
+
+.activites-cards{
+    display: flex;
+    justify-content: space-between;
+    height: 400px;
+}
+
+.activites-cards a {
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+}
+
+.activites-cards .card{
+    padding: 0;
+    height: 100%;
+}
+
+.activites-cards .card div{
+    height: 13%;
+    display: flex;
+    align-items: center;
+}
+
+.activites-cards h3{
+    padding-left: 20px;
+}
+
+.activites-cards img{
+    width: 100%;
+    height: 85%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/****** Footer ***********/
+footer{
+    display: flex;
+    background-color: var(--main-bg-color);
+    padding: 10px 20px;
+    margin-top: 30px;
+    gap: 50px;
+}
+
+footer section{
+    width: 33.33%;
+}
+
+/* Le code ci-dessous correspond à la version responsive uniquement */
+
+/****** Media queries ***********/
+/* Medium devices (tablets, less/equal than 1024px) */
+@media (max-width: 1024px) {
+    /****** Filtres ***********/
+    .filtres-container{
+        display: block;
+    }
+
+    /****** Hébergements ***********/
+    .hebergements-and-populaires {
+        flex-direction: column;
+    }
+
+    .hebergements {
+        width: 100%;
+    }
+
+    /****** Populaires ***********/
+    .populaires {
+        width: 100%;
+        margin-top: 50px;
+    }
+
+    .populaires-cards {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .populaires-cards a {
+        width: 30%;
+    }
+
+    .populaires-cards .card-title {
+        font-size: 14px;
+    }
+
+    .populaires-cards .card-subtitle {
+        font-size: 13px;
+    }
+
+    /****** Activités ***********/
+    .activites img{
+        height: 75%;
+    }
+
+    .activites-cards{
+        height: 250px;
+    }
+
+    .activites-cards .card div{
+        height: 23%;
+    }
+}
+
+/* Small devices (phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .main-container{
+        padding: 0;
+        margin: 0;
+    }
+
+    /****** Header ***********/
+    header{
+        display: block;
+        height: 50px;
+        margin-bottom: 30px;
+    }
+
+    header img{
+        display: block;
+        padding: 20px;
+        margin: auto;
+    }
+
+    nav{
+        border-bottom: 2px solid var(--main-bg-color);
+        gap: 0px;
+    }
+
+    nav a{
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a:hover{
+        color: var(--main-color);
+        border-top: none;
+        border-bottom: 2px solid var(--main-color)
+    }
+    
+    .rechercher{
+        padding: 30px 30px 0 30px;
+    }
+
+    /****** Rechercher ***********/
+    .rechercher form{
+        width: 100%;
+    }
+
+    .icon{
+        width: 30px;
+    }
+
+    .rechercher form input{
+        width: 100%
+    }
+
+    .rechercher form button{
+        width: 50px;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .button-icon{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .button-text{
+        display: none;
+    }
+
+    .filtre{
+        width: 35%;
+        justify-content: center;
+    }
+
+    /****** Hébergements and populaires ***********/
+    
+    .hebergements-and-populaires {
+        flex-direction: column-reverse;
+    }
+
+    .hebergements-and-populaires section{
+        border-radius: 0;
+    }
+
+    /****** Hébergements ***********/
+    .hebergements{
+        background-color: white !important;
+    }
+
+    .hebergements-cards{
+        display: block;
+    }
+
+    .hebergements-cards a{
+        width: 100%;
+    }
+
+    .afficher-plus{
+        background-color: white !important;
+        padding: 0;
+    }
+
+    /****** Populaires ***********/
+    .populaires{
+        margin: 0;
+    }
+
+    .populaires-cards{
+        display: block;
+    }
+
+    /****** Activités ***********/
+    .activites-cards{
+        display: block;
+        height: auto;
+    }
+
+    .activites-cards a{
+        width: 100%;
+        height: 200px;
+        padding-bottom: 20px;
+    }
+
+    /****** Footer ***********/
+    footer{
+        display: block;
+    }
+
+    footer section{
+        width: 100%;
+        padding-top: 30px;
+    }
+}
